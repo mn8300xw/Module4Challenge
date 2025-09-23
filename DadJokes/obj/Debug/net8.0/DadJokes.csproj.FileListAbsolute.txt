@@ -1,0 +1,15 @@
+/workspaces/Module4Challenge/DadJokes/bin/Debug/net8.0/DadJokes
+/workspaces/Module4Challenge/DadJokes/bin/Debug/net8.0/DadJokes.deps.json
+/workspaces/Module4Challenge/DadJokes/bin/Debug/net8.0/DadJokes.runtimeconfig.json
+/workspaces/Module4Challenge/DadJokes/bin/Debug/net8.0/DadJokes.dll
+/workspaces/Module4Challenge/DadJokes/bin/Debug/net8.0/DadJokes.pdb
+/workspaces/Module4Challenge/DadJokes/obj/Debug/net8.0/DadJokes.GeneratedMSBuildEditorConfig.editorconfig
+/workspaces/Module4Challenge/DadJokes/obj/Debug/net8.0/DadJokes.AssemblyInfoInputs.cache
+/workspaces/Module4Challenge/DadJokes/obj/Debug/net8.0/DadJokes.AssemblyInfo.cs
+/workspaces/Module4Challenge/DadJokes/obj/Debug/net8.0/DadJokes.csproj.CoreCompileInputs.cache
+/workspaces/Module4Challenge/DadJokes/obj/Debug/net8.0/DadJokes.sourcelink.json
+/workspaces/Module4Challenge/DadJokes/obj/Debug/net8.0/DadJokes.dll
+/workspaces/Module4Challenge/DadJokes/obj/Debug/net8.0/refint/DadJokes.dll
+/workspaces/Module4Challenge/DadJokes/obj/Debug/net8.0/DadJokes.pdb
+/workspaces/Module4Challenge/DadJokes/obj/Debug/net8.0/DadJokes.genruntimeconfig.cache
+/workspaces/Module4Challenge/DadJokes/obj/Debug/net8.0/ref/DadJokes.dll
